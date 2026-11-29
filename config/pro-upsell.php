@@ -29,8 +29,8 @@ return [
             'pl' => ['title' => 'Bezpieczne dla prywatności', 'desc' => 'Pokazywane jest tylko imię recenzenta i nazwa produktu, nigdy treść opinii ani e-mail.'],
         ],
         [
-            'en' => ['title' => 'Minimum-rating filter', 'desc' => 'Only show reviews of N stars or more. A review without stars never passes the minimum.'],
-            'pl' => ['title' => 'Filtr minimalnej oceny', 'desc' => 'Pokazuj tylko opinie o N gwiazdkach lub więcej. Opinia bez gwiazdek nigdy nie przechodzi tego progu.'],
+            'en' => ['title' => 'Minimum-rating filter', 'desc' => 'Only show reviews of N stars or more. While WooCommerce star ratings are on, a review without stars never passes.'],
+            'pl' => ['title' => 'Filtr minimalnej oceny', 'desc' => 'Pokazuj tylko opinie o N gwiazdkach lub więcej. Gdy oceny gwiazdkowe WooCommerce są włączone, opinia bez gwiazdek nie przechodzi progu.'],
         ],
         [
             'en' => ['title' => 'Review window', 'desc' => 'A configurable maximum review count and maximum review age.'],
@@ -38,7 +38,7 @@ return [
         ],
         [
             'en' => ['title' => 'Cached feed, real data', 'desc' => 'A transient avoids extra queries on every page load; built entirely on real WooCommerce review data.'],
-            'pl' => ['title' => 'Buforowany feed, prawdziwe dane', 'desc' => 'Transient zamiast dodatkowych zapytań przy każdym wczytaniu; budowane wyłącznie na prawdziwych danych opinii.'],
+            'pl' => ['title' => 'Pamięć podręczna, prawdziwe dane', 'desc' => 'Pamięć podręczna pozwala uniknąć dodatkowych zapytań przy każdym wczytaniu strony; lista powstaje wyłącznie z prawdziwych opinii WooCommerce.'],
         ],
     ],
 ];
