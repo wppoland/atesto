@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'The features below ship in the current PRO release.',
-        'pl' => 'Poniższe funkcje są dostępne w bieżącym wydaniu PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Recent-review popups', 'desc' => 'Recent, approved product reviews in the same rotation as the recent-sale popups, worded as a rating ("Sophie rated Harbor Leather Wallet ★★★★★"), never as a purchase.'],
