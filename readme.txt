@@ -121,6 +121,12 @@ Atesto does not contact any external service. The popups are built from your own
 
 Atesto is fully translatable and ships the `atesto.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Atesto stores its settings in your WordPress database and shows visitors the billing first name, billing city and first product of recent orders in a popup, built from your WooCommerce orders; it sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/atesto/privacy/](https://plogins.com/atesto/privacy/)
+
 == Changelog ==
 
 = 1.1.10 =

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Proof - Sales Notifications for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/atesto\n"
-"POT-Creation-Date: 2026-11-28T09:16:15+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:48:19+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:24:00+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -304,6 +304,12 @@ msgstr ""
 #, php-format
 msgid "%s ago"
 msgstr "Hace %s"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:358
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Próximamente"
