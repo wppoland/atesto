@@ -4,18 +4,18 @@ Tags: woocommerce, social proof, sales notification, popup, fomo
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.10
+Stable tag: 1.1.11
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Show a small corner popup of recent WooCommerce sales. Real orders only, first name and city only, no jQuery, no layout shift.
+Show a small corner popup of recent WooCommerce sales. Real orders only, first name, city and product only, no jQuery, no layout shift.
 
 == Description ==
 
 Atesto shows a small popup in a corner of your storefront that names a recent purchase, for example "Alex from Berlin bought Hoodie 2 hours ago". The popup is built from orders that actually happened, so visitors see real activity rather than invented counters.
 
-Each popup carries only two pieces of customer data: the billing first name and the billing city. Surnames, emails, full addresses and order numbers never leave the server. When an order has no first name, Atesto substitutes a word you choose (the default is "Someone").
+Each popup carries two pieces of customer data, the billing first name and the billing city, plus the name of the first product in the order. Surnames, emails, full addresses and order numbers never leave the server. When an order has no first name, Atesto substitutes a word you choose (the default is "Someone").
 
 If there are no completed or processing orders in the last 30 days, Atesto loads nothing at all. No popup, no script, no empty widget.
 
@@ -84,7 +84,7 @@ No. Every popup comes from a real WooCommerce order. With no qualifying orders, 
 
 = What customer data ends up in the browser? =
 
-Only the billing first name and billing city. Surnames, emails, addresses and order numbers stay on the server and are never sent to the page.
+Only the billing first name and billing city, together with the name of the first product in the order. Surnames, emails, addresses and order numbers stay on the server and are never sent to the page.
 
 = Which orders does it use? =
 
@@ -128,6 +128,9 @@ Atesto stores its settings in your WordPress database and shows visitors the bil
 Full details: [plogins.com/atesto/privacy/](https://plogins.com/atesto/privacy/)
 
 == Changelog ==
+
+= 1.1.11 =
+* Fixed: the readme said the popup shows only first name and city. It also shows the first product of the order. Wording corrected everywhere.
 
 = 1.1.10 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
