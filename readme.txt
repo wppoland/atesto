@@ -34,6 +34,8 @@ It declares compatibility with WooCommerce High-Performance Order Storage (HPOS)
 
 Source and issue tracker: the code lives at [github.com/wppoland/atesto](https://github.com/wppoland/atesto). Bug reports and patches are welcome there.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Atesto Pro ==
 
 Atesto Pro is a separate paid plugin that extends Atesto.
